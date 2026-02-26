@@ -1,0 +1,9 @@
+{
+    "name": "WalkButton",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/AntSkarr/Silksong-Walk-Button-Mod",
+    "description": "A simple cosmetic mod for Silksong. Hold a certain (customizable) key to walk slowly.",
+    "dependencies": [
+        "BepInEx-BepInExPack_Silksong-5.4.2304"
+    ]
+}
